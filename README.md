@@ -12,6 +12,7 @@ Each tool is a single Python file with **no dependencies** (Python 3.10+). Hones
 | **[Homelab VM Backup Check](homelab-vm-backup-check/)** | Read-only health check for a VM backup folder: freshness, count, size, retention candidates | `python3 homelab-vm-backup-check/backup_check.py --help` |
 | **[Data Center Rack Power Calculator](datacenter-rack-power-calculator/)** | Rack load to amps, breaker headroom, heat (BTU/hr), cooling tons, and PUE | `python3 datacenter-rack-power-calculator/rack_power.py --help` |
 | **[CPU Cache vs RAM Demo](cpu-cache-memory-bandwidth-demo/)** | Why memory access patterns matter: sequential vs random access beyond cache size | `python3 cpu-cache-memory-bandwidth-demo/cache_demo.py --help` |
+| **[Local Agent Tool Router](local-agent-tool-router/)** | The AI-agent loop without an API key: route a request to an allowlisted tool, with a step limit and JSON trace | `python3 local-agent-tool-router/agent.py "calculate 24 * 1.8 + 32"` |
 
 > Check each folder's README for exact usage and examples — script names and flags are documented there.
 
