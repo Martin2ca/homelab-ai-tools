@@ -8,7 +8,7 @@ Each tool is a single Python file with **no dependencies** (Python 3.10+). Hones
 
 | Tool | What it does | Run |
 |---|---|---|
-| **[Local LLM Fit Checker](local-llm-fit-checker/)** | Estimate whether a quantized LLM fits in your RAM/VRAM before you download it | `python3 local-llm-fit-checker/fit_check.py --help` |
+| **[Local LLM Fit Checker](local-llm-fit-checker/)** | Estimate whether a quantized LLM fits in your RAM/VRAM before you download it | `python3 local-llm-fit-checker/fit_checker.py --help` |
 | **[Homelab VM Backup Check](homelab-vm-backup-check/)** | Read-only health check for a VM backup folder: freshness, count, size, retention candidates | `python3 homelab-vm-backup-check/backup_check.py --help` |
 | **[Data Center Rack Power Calculator](datacenter-rack-power-calculator/)** | Rack load to amps, breaker headroom, heat (BTU/hr), cooling tons, and PUE | `python3 datacenter-rack-power-calculator/rack_power.py --help` |
 | **[CPU Cache vs RAM Demo](cpu-cache-memory-bandwidth-demo/)** | Why memory access patterns matter: sequential vs random access beyond cache size | `python3 cpu-cache-memory-bandwidth-demo/cache_demo.py --help` |
